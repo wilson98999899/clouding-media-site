@@ -182,6 +182,7 @@ Office Manager
 
 Green office, small steps matter. Integrating sustainability into daily life.
 
+<!-- 暫時隱藏（2026-12-04 wilson 指示），要恢復就刪掉這行與結尾那行
 ![Photo](/wp-content/uploads/2024/12/photo-12.jpg)
 
 Market Research Analyst & Data Analyst
@@ -189,7 +190,9 @@ Market Research Analyst & Data Analyst
 ｜Patricia Wei｜
 
 Data insights drive green decisions.
+隱藏結束 -->
 
+<!-- 暫時隱藏（2026-12-04 wilson 指示），要恢復就刪掉這行與結尾那行
 ![Photo](/wp-content/uploads/2024/12/photo-13.jpg)
 
 Jr. Carbon Project Manager
@@ -197,7 +200,9 @@ Jr. Carbon Project Manager
 ｜Ping Wu｜
 
 Turns vision into reality. Creating green miracles through action.
+隱藏結束 -->
 
+<!-- 暫時隱藏（2026-12-04 wilson 指示），要恢復就刪掉這行與結尾那行
 ![Photo](/wp-content/uploads/2024/12/photo-14.jpg)
 
 Jr. Carbon Project Manager
@@ -205,7 +210,9 @@ Jr. Carbon Project Manager
 ｜Trina Yang｜
 
 One tree, one sustainable future.
+隱藏結束 -->
 
+<!-- 暫時隱藏（2026-12-04 wilson 指示），要恢復就刪掉這行與結尾那行
 ![Photo](/wp-content/uploads/2025/10/Linda-Chen2-.jpg)
 
 Jr. Carbon Project Manager
@@ -213,6 +220,7 @@ Jr. Carbon Project Manager
 ｜Linda Chen｜
 
 Nature is not a place to visit, it is home
+隱藏結束 -->
 
 ![Photo](/wp-content/uploads/2024/12/photo-15.jpg)
 
