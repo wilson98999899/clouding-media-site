@@ -15,7 +15,6 @@ zh-hant:
       - {name: 投資人, url: /impact-investors/, parent: opp, weight: 3}
       - {name: 觀點與動態, url: /blog/, weight: 60}
       - {name: 市場情報, weight: 70, identifier: intel}
-      - {name: 市場動態, url: /news/, parent: intel, weight: 1}
       - {name: 市場週報, url: /reports/weekly/, parent: intel, weight: 2}
       - {name: 碳市場掃描, url: /reports/scan/, parent: intel, weight: 3}
       - {name: 聯繫我們, url: /contact-us/, weight: 80}
@@ -27,7 +26,6 @@ zh-hant:
       - {name: 聯繫我們, url: /contact-us/, parent: f1, weight: 4}
       - {name: 內容, weight: 20, identifier: f2}
       - {name: 觀點與動態, url: /blog/, parent: f2, weight: 1}
-      - {name: 市場動態, url: /news/, parent: f2, weight: 2}
       - {name: 市場週報, url: /reports/weekly/, parent: f2, weight: 3}
       - {name: 碳市場掃描, url: /reports/scan/, parent: f2, weight: 4}
       - {name: 法律, weight: 30, identifier: f3}
