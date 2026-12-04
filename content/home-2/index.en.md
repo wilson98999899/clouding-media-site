@@ -86,7 +86,8 @@ Expanded consultancy services to include AFOLU project evaluations and forged st
 
 ![Photo](/wp-content/uploads/2026/01/林幸助4.jpg)
 
-Blue Carbon Consultant Ph.D. Hsing Juh Lin
+Blue Carbon Consultant  
+Ph.D. Hsing Juh Lin
 
 Taiwan Lifetime Distinguished Professor  
 National Chung Hsing University
@@ -97,58 +98,6 @@ He is a member of the IUCN’s Mangrove Specialist Group, where he leads the Red
 ![Photo](/wp-content/uploads/2026/03/林士淵2.jpg)
 
 Land & Geospatial Consultant Ph.D. Lin Shih Yuan
-
-Department of Land Economics, National Chengchi University
-
-Professor Lin Shih-Yuan is a full-time professor in the Department of Land Economics at National Chengchi University. His expertise includes geospatial land information analysis, remote sensing applications, and land-use change research. His work integrates GIS, remote sensing technologies, and spatial econometric methods, with a long-term focus on cross-border land-use structures and the integrated analysis of spatial data. He also has the capability to transform multi-source geospatial information into standardized land interpretation models.  
-Together with AllO2, Professor Lin has been developing a cross-border remote sensing and land interpretation framework. This framework systematically integrates satellite imagery, geospatial data, and local ground-truth information to build a consistent and scalable spatial data structure, which is being accumulated over time as a reusable long-term data asset. The objective is to provide a critical foundation for MRV (Measurement, Reporting, and Verification) in nature-based carbon sequestration projects, thereby enhancing data accuracy and transparency.
-
-![Photo](/wp-content/uploads/2024/12/photo-02.jpg)
-
-Carbon Consultant Ph.D. Chien Ming Lee
-
-Natural Resource and Environmental Management, National Taipei University
-
-Ph.D. in Economics, currently an adjunct professor. Participated in nearly 30 years of UNFCCC conferences, focusing on climate change research and promoting low-carbon lifestyle transformation. Extensively contributed to green sustainability, climate change, and industrial carbon reduction, publishing over 100 journal articles and research projects.
-
-![Photo](/wp-content/uploads/2024/12/photo-03.jpg)
-
-Ecological Forestry Director Ph.D.Chaur Tzuhn Chen
-
-National Pingtung University
-
-Professor Chaur-Tzuhn Chen has dedicated his career to forest resource surveys, particularly focusing on applying Geographic Information Systems (GIS) and remote sensing technologies in forest management. He has also been actively promoting afforestation and carbon reduction initiatives. He has been recognized multiple times with the National Science Council's Category A Research Award.
-
-![Photo](/wp-content/uploads/2024/12/photo-04.jpg)
-
-Forest Economics Consultant Ph.D. Te Hsin Yang
-
-Department Of Forestry, NCHU
-
-Research expertise in Wood organization and identification Research and development of functional composite materials and engineered wood.
-
-![Photo](/wp-content/uploads/2024/12/photo-05.jpg)
-
-Wood Utilization Director Xin Qiao Fang
-
-Adamas Architecture & Design
-
-Specializing in the use of timber in construction and its practical implementation. Qualified in UN SDGs and ESG Sustainable Development Goals Teacher Training.
-
-![Photo](/wp-content/uploads/2026/01/林幸助4.jpg)
-
-Blue Carbon Consultant  
-Ph.D. Hsing Juh Lin
-
-Taiwan Lifetime Distinguished Professor  
-National Chung Hsing University
-
-Professor Hsing-Juh Lin, a Lifetime Distinguished Professor at National Chung Hsing University, is an internationally acclaimed authority on wetland ecology and blue carbon. He serves as a Lead Author for the UN’s Regional Assessment Report on Biodiversity and Ecosystem Services for Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES). He is a member of the IUCN’s Mangrove Specialist Group, where he leads the Red List of Ecosystems Assessments for Mangroves. With over 200 peer-reviewed publications, his expertise centers on ecosystem services and carbon sequestration. As Taiwan’s first carbon credit technical expert certified by the TAF, his profound academic background and extensive international project experience provide the critical scientific oversight necessary to ensure the success of global mangrove carbon credit initiatives.
-
-![Photo](/wp-content/uploads/2026/03/林士淵2.jpg)
-
-Land & Geospatial Consultant  
-Ph.D. Lin Shih Yuan
 
 Department of Land Economics, National Chengchi University
 
@@ -175,7 +124,7 @@ Professor Chaur-Tzuhn Chen has dedicated his career to forest resource surveys, 
 
 ![Photo](/wp-content/uploads/2024/12/photo-04.jpg)
 
-Forest Economics Consultant   
+Forest Economics Consultant  
 Ph.D. Te Hsin Yang
 
 Department Of Forestry, NCHU
