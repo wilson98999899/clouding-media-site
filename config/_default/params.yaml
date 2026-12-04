@@ -147,7 +147,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   seo:
     # Browser tab title override (defaults to identity.name if not set)
-    title: ""
+    title: "奧森氧國際"
     # For local_business identity type only
     location:
       address:

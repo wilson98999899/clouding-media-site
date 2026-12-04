@@ -42,6 +42,8 @@ en:
       identity:
         tagline: Nature-based carbon solutions across ASEAN
         description: AllO2 is executing nature-based carbon offset projects across ASEAN countries to advance sustainability.
+      seo:
+        title: AllO2
   menus:
     main:
       - {name: Home, url: /en/, weight: 10}
