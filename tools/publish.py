@@ -15,7 +15,8 @@
 
 流程：
 1. 讀取禁止發佈清單，比對全文（含附件 .docx 的文字）。
-   清單來源依序為：--blocklist 指定的檔案、~/.afallo2/blocklist.txt。
+   清單來源依序為：--blocklist 指定的檔案、~/.afallo2/blocklist.txt；
+   市場週報與碳市場掃描另加 ~/.afallo2/blocklist_reports.txt。
    清單一行一個關鍵字，# 開頭為註解。清單只放在本機，
    絕不放進這個公開程式庫或 GitHub 的任何設定。
 2. 有命中：整段刪除。含有清單字詞的段落、條列項目、表格列一律刪掉，
@@ -157,6 +158,13 @@ def main():
 
     # 1. 禁止發佈清單：命中的內容整段刪除
     words = load_blocklist(a.blocklist)
+    if words is not None and a.kind in ("weekly", "scan"):
+        # 報告類另加一份清單：擋「我方／我們／AllO2」等和公司有關的寫法
+        extra = Path.home() / ".afallo2" / "blocklist_reports.txt"
+        if not extra.is_file():
+            print("找不到報告類禁止發佈清單 blocklist_reports.txt，不發佈。")
+            return 2
+        words += load_blocklist(str(extra))
     if words is None:
         print("找不到禁止發佈清單，不發佈。")
         return 2

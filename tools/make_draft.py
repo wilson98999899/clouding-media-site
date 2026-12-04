@@ -58,6 +58,9 @@ def main():
 
     report = [f"來源：{src}", f"草稿：{draft}", ""]
     words = publish.load_blocklist(None)
+    extra = Path.home() / ".afallo2" / "blocklist_reports.txt"
+    if words is not None and extra.is_file():
+        words += publish.load_blocklist(str(extra))
     if words is None:
         report.append("⚠ 找不到禁止發佈清單，正式發佈時會被拒絕。")
     else:
