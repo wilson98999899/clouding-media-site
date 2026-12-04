@@ -81,7 +81,7 @@ AllO2 分別於緬甸與臺灣完成公司設立登記。
 
 ## AllO2 顧問
 
-![](/wp-content/uploads/2026/01/林幸助4.jpg)
+![照片](/wp-content/uploads/2026/01/林幸助4.jpg)
 
 Blue Carbon Consultant 林幸助 教授
 
@@ -91,7 +91,7 @@ National Chung Hsing University
 林幸助教授為國際知名的濕地生態與藍碳權威，現為國立中興大學終身特聘教授。他擔任聯合國IPBES生物多樣性及生態系服務評估報告領銜作者，並為國際自然保育聯盟（IUCN）紅樹林專家群成員，主導紅樹林生態系紅皮書的編寫。  
 林教授專精於生態系服務與碳匯研究，發表超過200篇學術論文，更是臺灣首位獲TAF認證的碳匯技術專家。他深厚的學術成就與豐富的國際專案經驗，將能為國際紅樹林碳權專案的嚴謹執行與成功落地提供關鍵指導。
 
-![](/wp-content/uploads/2026/03/林士淵2.jpg)
+![照片](/wp-content/uploads/2026/03/林士淵2.jpg)
 
 Land & Geospatial Consultant 林士淵 教授
 
@@ -100,7 +100,7 @@ Department of Land Economics, National Chengchi University
 林士淵教授為國立政治大學地政學系專任教授，專長於土地空間資訊分析、遙測應用與土地利用變遷研究。其研究結合 GIS、遙測技術與空間計量方法，長期關注跨國土地使用結構與空間資料之整合分析，並具備將多源地理資訊轉化為標準化土地判釋模型之能力。  
 林教授與 AllO2 共同建立可跨國應用之遙測與土地判釋框架，系統性整合衛星影像、地理資料與在地驗證資訊，發展具一致性與可擴展性的空間資料結構，逐步累積為長期可複用之數據資產。目標為自然碳匯專案 MRV（量測、報告與驗證）的關鍵基礎，提升數據準確性與透明度。
 
-![](/wp-content/uploads/2024/12/photo-02.jpg)
+![照片](/wp-content/uploads/2024/12/photo-02.jpg)
 
 Carbon Consultant 李堅明 教授
 
@@ -108,7 +108,7 @@ Natural Resource and Environmental Management, National Taipei University
 
 經濟學博士，現任大學兼任教授。參與近30年UNFCCC氣候會議，專注氣候變遷研究與低碳生活推廣，深度投入永續發展、氣候行動與產業減碳。曾發表超過百篇學術論文與研究成果。
 
-![](/wp-content/uploads/2024/12/photo-03.jpg)
+![照片](/wp-content/uploads/2024/12/photo-03.jpg)
 
 Ecological Forestry Director 陳朝圳 博士
 
@@ -116,7 +116,7 @@ National Pingtung University
 
 森林資源專家，專長於地理資訊系統（GIS）與遙測技術於森林碳匯與造林減碳實務之應用。長年致力於森林資源調查與碳管理工作，並多次獲得國科會甲類研究獎肯定。
 
-![](/wp-content/uploads/2024/12/photo-04.jpg)
+![照片](/wp-content/uploads/2024/12/photo-04.jpg)
 
 Forest Economics Consultant 楊德新 博士
 
@@ -124,7 +124,7 @@ Department Of Forestry, NCHU
 
 專精於木材組織結構與鑑別研究，並從事功能性複合材料與工程木材的研發，致力於木質資源的高效利用與應用研究。
 
-![](/wp-content/uploads/2024/12/photo-05.jpg)
+![照片](/wp-content/uploads/2024/12/photo-05.jpg)
 
 Wood Utilization Director 方新樵 設計師
 
@@ -132,7 +132,7 @@ Adamas Architecture & Design
 
 木材建築應用專家，具備聯合國SDGs與ESG永續發展目標教師訓練資格，致力於木材在碳管理及永續工程上的策略應用。
 
-![](/wp-content/uploads/2026/01/林幸助4.jpg)
+![照片](/wp-content/uploads/2026/01/林幸助4.jpg)
 
 Blue Carbon Consultant  
 林幸助 教授
@@ -142,7 +142,7 @@ National Chung Hsing University
 
 林教授與 AllO2 共同建立可跨國應用之遙測與土地判釋框架，系統性整合衛星影像、地理資料與在地驗證資訊，發展具一致性與可擴展性的空間資料結構，逐步累積為長期可複用之數據資產。目標為自然碳匯專案 MRV（量測、報告與驗證）的關鍵基礎，提升數據準確性與透明度。 林幸助教授為國際知名的濕地生態與藍碳權威，現為國立中興大學終身特聘教授。他擔任聯合國IPBES生物多樣性及生態系服務評估報告領銜作者，並為國際自然保育聯盟（IUCN）紅樹林專家群成員，主導紅樹林生態系紅皮書的編寫。
 
-![](/wp-content/uploads/2026/03/林士淵2.jpg)
+![照片](/wp-content/uploads/2026/03/林士淵2.jpg)
 
 Land & Geospatial Consultant  
 林士淵 教授
@@ -152,7 +152,7 @@ Department of Land Economics, National Chengchi University
 林士淵教授為國立政治大學地政學系專任教授，專長於土地空間資訊分析、遙測應用與土地利用變遷研究。其研究結合 GIS、遙測技術與空間計量方法，長期關注跨國土地使用結構與空間資料之整合分析，並具備將多源地理資訊轉化為標準化土地判釋模型之能力。  
 林教授與 AllO2 共同建立可跨國應用之遙測與土地判釋框架，系統性整合衛星影像、地理資料與在地驗證資訊，發展具一致性與可擴展性的空間資料結構，逐步累積為長期可複用之數據資產。目標為自然碳匯專案 MRV（量測、報告與驗證）的關鍵基礎，提升數據準確性與透明度。
 
-![](/wp-content/uploads/2024/12/photo-02.jpg)
+![照片](/wp-content/uploads/2024/12/photo-02.jpg)
 
 Carbon Consultant  
 李堅明 教授
@@ -161,7 +161,7 @@ Natural Resource and Environmental Management, National Taipei University
 
 經濟學博士，現任大學兼任教授。參與近30年UNFCCC氣候會議，專注氣候變遷研究與低碳生活推廣，深度投入永續發展、氣候行動與產業減碳。曾發表超過百篇學術論文與研究成果。
 
-![](/wp-content/uploads/2024/12/photo-03.jpg)
+![照片](/wp-content/uploads/2024/12/photo-03.jpg)
 
 Ecological Forestry Director  
 陳朝圳 博士
@@ -170,7 +170,7 @@ National Pingtung University
 
 森林資源專家，專長於地理資訊系統（GIS）與遙測技術於森林碳匯與造林減碳實務之應用。長年致力於森林資源調查與碳管理工作，並多次獲得國科會甲類研究獎肯定。
 
-![](/wp-content/uploads/2024/12/photo-04.jpg)
+![照片](/wp-content/uploads/2024/12/photo-04.jpg)
 
 Forest Economics Consultant   
 楊德新 博士
@@ -179,7 +179,7 @@ Department Of Forestry, NCHU
 
 專精於木材組織結構與鑑別研究，並從事功能性複合材料與工程木材的研發，致力於木質資源的高效利用與應用研究。
 
-![](/wp-content/uploads/2024/12/photo-05.jpg)
+![照片](/wp-content/uploads/2024/12/photo-05.jpg)
 
 Wood Utilization Director  
 方新樵 設計師
@@ -190,7 +190,7 @@ Adamas Architecture & Design
 
 ## AllO2 團隊
 
-![](/wp-content/uploads/2026/03/Wilson.jpg)
+![照片](/wp-content/uploads/2026/03/Wilson.jpg)
 
 COO
 
@@ -198,7 +198,7 @@ COO
 
 Green investments, sustainable returns. Balancing environment and economy.
 
-![](/wp-content/uploads/2024/11/photo-12.jpg)
+![照片](/wp-content/uploads/2024/11/photo-12.jpg)
 
 CMO
 
@@ -206,7 +206,7 @@ CMO
 
 A year of work for a centimeter ring growth.
 
-![](/wp-content/uploads/2026/01/Rachel-Fan-1.jpg)
+![照片](/wp-content/uploads/2026/01/Rachel-Fan-1.jpg)
 
 Chief Audit Executive,CAE
 
@@ -214,7 +214,7 @@ Chief Audit Executive,CAE
 
 Audit is what turns carbon claims into verified truth.
 
-![](/wp-content/uploads/2026/06/danny2.png)
+![照片](/wp-content/uploads/2026/06/danny2.png)
 
 ASEAN Public Relations Manager
 
@@ -222,7 +222,7 @@ ASEAN Public Relations Manager
 
 Safeguarding Earth through us now.
 
-![](/wp-content/uploads/2024/12/photo-11.jpg)
+![照片](/wp-content/uploads/2024/12/photo-11.jpg)
 
 Office Manager
 
@@ -230,7 +230,7 @@ Office Manager
 
 Green office, small steps matter. Integrating sustainability into daily life.
 
-![](/wp-content/uploads/2024/12/photo-12.jpg)
+![照片](/wp-content/uploads/2024/12/photo-12.jpg)
 
 Market Research Analyst & Data Analyst
 
@@ -238,7 +238,7 @@ Market Research Analyst & Data Analyst
 
 Data insights drive green decisions.
 
-![](/wp-content/uploads/2024/12/photo-13.jpg)
+![照片](/wp-content/uploads/2024/12/photo-13.jpg)
 
 Jr. Carbon Project Manager
 
@@ -246,7 +246,7 @@ Jr. Carbon Project Manager
 
 Turns vision into reality. Creating green miracles through action.
 
-![](/wp-content/uploads/2024/12/photo-14.jpg)
+![照片](/wp-content/uploads/2024/12/photo-14.jpg)
 
 Jr. Carbon Project Manager
 
@@ -254,7 +254,7 @@ Jr. Carbon Project Manager
 
 One tree, one sustainable future.
 
-![](/wp-content/uploads/2025/10/Linda-Chen2-.jpg)
+![照片](/wp-content/uploads/2025/10/Linda-Chen2-.jpg)
 
 Jr. Carbon Project Manager
 
@@ -262,7 +262,7 @@ Jr. Carbon Project Manager
 
 Nature is not a place to visit, it is home
 
-![](/wp-content/uploads/2024/12/photo-15.jpg)
+![照片](/wp-content/uploads/2024/12/photo-15.jpg)
 
 Geographic Information Analyst
 
@@ -270,7 +270,7 @@ Geographic Information Analyst
 
 Every leaf is Earth's breath.
 
-![](/wp-content/uploads/2024/12/photo-16.jpg)
+![照片](/wp-content/uploads/2024/12/photo-16.jpg)
 
 Special Assistant to CEO
 
@@ -278,16 +278,7 @@ Special Assistant to CEO
 
 Unity in Action, Sustainability for ASEAN
 
-![](/wp-content/uploads/2025/12/Wai-Phyo-Han.jpg)
-
-Project Team Lead
-
-｜Wai Phyo Han｜
-
-Store carbon today  
-Cool the world tomorrow
-
-![](/wp-content/uploads/2025/12/Kyaw-Soe-Htun.jpg)
+![照片](/wp-content/uploads/2025/12/Kyaw-Soe-Htun.jpg)
 
 Project Technician & Coordinator
 

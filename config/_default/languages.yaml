@@ -2,7 +2,7 @@ zh-hant:
   locale: zh-Hant
   label: 中文
   weight: 1
-  title: AllO2 奧森氧整合科技
+  title: 奧森氧國際
   menus:
     main:
       - {name: 首頁, url: /, weight: 10}

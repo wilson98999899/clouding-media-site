@@ -1,12 +1,12 @@
 ---
-title: 'AllO2 奧森氧整合科技'
+title: '奧森氧國際'
 date: 2024-11-07
 type: landing
 
 sections:
   - block: hero
     content:
-      eyebrow: 'AllO2 奧森氧整合科技'
+      eyebrow: '奧森氧國際'
       title: '以自然為本的[碳權專案]'
       text: '碳權顧問服務、自然碳匯專案開發與土地永續評估'
       primary_action:

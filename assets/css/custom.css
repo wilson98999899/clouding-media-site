@@ -1,0 +1,49 @@
+/* ============================================================
+   AllO2 網站自訂樣式
+   1. 字體：中文用思源黑體（Noto Sans TC），字重一般、行距加大，較好讀
+   2. 團隊與顧問照片：統一大小與比例
+   ============================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+
+:root {
+  --allo2-font: "Poppins", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --allo2-heading-font: "Montserrat", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--allo2-font) !important;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--allo2-heading-font) !important;
+}
+
+/* 內文：字重不用細體、行距與字距放寬、顏色加深 */
+.prose {
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: 0.02em;
+}
+.prose p,
+.prose li {
+  font-weight: 400;
+}
+html:not(.dark) .prose {
+  color: #1f2937;
+}
+
+/* 團隊與顧問照片：同樣寬度、同樣 4:3 比例，裁切時保留臉部 */
+.prose img[alt="照片"],
+.prose img[alt="Photo"] {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 25%;
+  margin: 0 auto;
+  border-radius: 0.5rem;
+}
