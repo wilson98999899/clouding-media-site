@@ -4,7 +4,6 @@
 
 用法（在 afallo2-site 程式庫根目錄執行）：
 
-    python tools/publish.py news   <公開版.md>                 # 每日市場動態
     python tools/publish.py weekly <公開版.md> --attach 週報.docx
     python tools/publish.py scan   <公開版.md>
     python tools/publish.py blog   <文章.md> --attach 圖卡.png
@@ -22,7 +21,8 @@
 2. 有命中：整段刪除。含有清單字詞的段落、條列項目、表格列一律刪掉，
    標題含有字詞則整則不發佈。.docx 附件含有字詞就不附上。
    刪除後若沒有剩下內容，整則不發佈。
-3. 刪除後再檢查一次，確定沒有任何字詞，才提交並推送到 main，
+3. 刪除後再檢查一次，確定沒有任何字詞，才提交並推送到目前所在的分支
+   （試放期間為 clouding-media-site 的 allo2-trial；正式站為 main），
    網站約 2 分鐘後更新。
 4. 找不到清單：不發佈，結束碼為 2，避免漏網。
 """
@@ -40,7 +40,6 @@ ROOT = Path(__file__).resolve().parent.parent
 TPE = timezone(timedelta(hours=8))
 
 KINDS = {
-    "news":   ("content/news",           "市場動態"),
     "weekly": ("content/reports/weekly", "市場週報"),
     "scan":   ("content/reports/scan",   "碳市場掃描"),
     "blog":   ("content/blog",           "文章"),
@@ -211,16 +210,19 @@ def main():
         return 0
 
     # 3. 提交並推送
-    git("fetch", "origin", "main")
+    branch = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    git("fetch", "origin", branch)
     git("add", str(rel))
     msg = f"{label}：{date}"
-    git("commit", "-m", msg)
-    r = git("pull", "--rebase", "origin", "main", check=False)
+    git("-c", "user.name=wilson98999899",
+        "-c", "user.email=280741823+wilson98999899@users.noreply.github.com",
+        "commit", "-m", msg)
+    r = git("pull", "--rebase", "origin", branch, check=False)
     if r.returncode != 0:
         print(r.stderr)
         return 1
-    git("push", "origin", "HEAD:main")
-    print("已推送到 main，網站約 2 分鐘後更新。")
+    git("push", "origin", f"HEAD:{branch}")
+    print(f"已推送到 {branch}，網站約 2 分鐘後更新。")
     return 0
 
 
